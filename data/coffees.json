@@ -1,0 +1,40 @@
+{
+  "coffees": [
+  {
+    "id": 1,
+    "name": "Espresso",
+    "description": "Rich and intense with a velvety crema.",
+    "image": "/images/coffees/espresso.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Cappuccino",
+    "description": "Espresso with steamed milk and soft foam.",
+    "image": "/images/coffees/cappuccino.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Latte",
+    "description": "Smooth and creamy with a mild coffee taste.",
+    "image": "/images/coffees/latte.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Flat White",
+    "description": "Velvety microfoam over a double shot of espresso.",
+    "image": "/images/coffees/flat-white.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Cortado",
+    "description": "Equal parts espresso and warm milk, no foam.",
+    "image": "/images/coffees/cortado.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Mocha",
+    "description": "Espresso blended with chocolate and steamed milk.",
+    "image": "/images/coffees/mocha.jpg"
+  }
+]
+}
