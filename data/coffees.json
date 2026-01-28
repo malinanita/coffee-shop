@@ -1,5 +1,5 @@
 {
-  "coffees": [
+  "items": [
   {
     "id": 1,
     "name": "Espresso",
@@ -22,7 +22,7 @@
     "id": 4,
     "name": "Flat White",
     "description": "Velvety microfoam over a double shot of espresso.",
-    "image": "/images/coffees/flat-white.jpg"
+    "image": "/images/coffees/flat-white1.jpg"
   },
   {
     "id": 5,

@@ -29,7 +29,9 @@ export default function RootLayout({
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
         <MainNavigation />
-        {children}
+        <div className="pr-50">
+          {children}
+        </div>
       </body>
     </html>
   );
