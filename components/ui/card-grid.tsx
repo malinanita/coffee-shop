@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { CoffeeDrinks } from "@/types/coffee-drinks";
+import CoffeeCard from "./coffee-card";
 
 //export default function CardGrid(props: { coffees: CoffeeDrinks[] }) {
 export default function CardGrid( { coffees }: { coffees: CoffeeDrinks[]} ) {
@@ -11,14 +12,7 @@ export default function CardGrid( { coffees }: { coffees: CoffeeDrinks[]} ) {
         //props.coffees.map((coffeeDrink)=> (
         coffees.map((coffeeDrink)=> (
         <li key={coffeeDrink.id}>
-          <Image 
-            src={coffeeDrink.image}
-            alt={coffeeDrink.name}
-            width={90} 
-            height={130}
-            className="w-90 h-130 object-cover"
-          />
-          <h3>{coffeeDrink.name}</h3>
+          <CoffeeCard name={coffeeDrink.name} imgStr={coffeeDrink.image ?? "/images/placeholder.jpg"} />
         </li>))
       }
       </ul>
