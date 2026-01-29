@@ -10,31 +10,42 @@
     "id": 2,
     "name": "Cappuccino",
     "description": "Espresso with steamed milk and soft foam.",
-    "image": "/images/coffees/cappuccino.jpg"
+    "image": "/images/coffees/cappuccino.jpg",
+    "options": "milk, oat milk, sugar free"
   },
   {
     "id": 3,
     "name": "Latte",
     "description": "Smooth and creamy with a mild coffee taste.",
-    "image": "/images/coffees/latte.jpg"
+    "image": "/images/coffees/latte.jpg",
+    "options": "milk, oat milk"
   },
   {
     "id": 4,
     "name": "Flat White",
     "description": "Velvety microfoam over a double shot of espresso.",
-    "image": "/images/coffees/flat-white1.jpg"
+    "image": "/images/coffees/flat-white1.jpg",
+    "options": "milk, oat milk"
   },
   {
     "id": 5,
     "name": "Cortado",
     "description": "Equal parts espresso and warm milk, no foam.",
-    "image": "/images/coffees/cortado.jpg"
+    "image": "/images/coffees/cortado.jpg",
+    "options": "milk, oat milk"
   },
   {
     "id": 6,
     "name": "Mocha",
     "description": "Espresso blended with chocolate and steamed milk.",
-    "image": "/images/coffees/mocha.jpg"
+    "image": "/images/coffees/mocha.jpg",
+    "options": "milk, oat milk"
+  },
+  {
+    "id": 7,
+    "name": "Seasonal Latte",
+    "description": "Sweet and creamy with a seasonal flavouring.",
+    "options": "milk, oat milk"
   }
 ]
 }

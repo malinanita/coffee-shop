@@ -12,7 +12,6 @@ export default function Home() {
           className="object-cover object-top"
         />
 
-
         <div className="absolute z-10 right-[20em] top-1/2 -translate-y-3/5 flex flex-col items-center text-amber-900">
           {/* Logo */}
           <Image
