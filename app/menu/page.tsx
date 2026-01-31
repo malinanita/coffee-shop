@@ -7,9 +7,8 @@ export default function Page() {
   const {items: coffeeDrinks} = data; 
 
   return (
-    <main className="px-8 py-8 dark:bg-[#54270A]">
+    <main className="px-13 py-8 dark:bg-[#54270A]">
       <CardGrid coffees={coffeeDrinks}/>
     </main>
-    
   );
 }
