@@ -14,8 +14,9 @@ export default function CoffeeCard({ coffeeDrink }: { coffeeDrink: CoffeeDrinks}
           height={130}
           className="w-90 h-130 object-cover"
         />
-        <h3 className="text-lg py-2">{coffeeDrink.name}</h3>
+        <h1 className="text-lg py-2">{coffeeDrink.name}</h1>
         <p>{coffeeDrink.description}</p>
+        
         { coffeeDrink.options ?
             <Image className="py-2" src="/images/milk-options.png" alt="Milk options available for coffee drink" height="40" width="40"/> 
             : null
