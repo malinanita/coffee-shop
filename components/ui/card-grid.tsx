@@ -10,9 +10,11 @@ export default function CardGrid( { coffees }: { coffees: CoffeeDrinks[]} ) {
       {
         //props.coffees.map((coffeeDrink)=> (
         coffees.map((coffeeDrink)=> (
-        <li key={coffeeDrink.id}>
-          <CoffeeCard coffeeDrink={coffeeDrink} />
-        </li>))
+          <li key={coffeeDrink.id}>
+            <CoffeeCard coffeeDrink={coffeeDrink} />
+          </li>
+          )
+        )
       }
       </ul>
     </section>
